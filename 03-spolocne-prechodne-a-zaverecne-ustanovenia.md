@@ -144,7 +144,7 @@ Ustanovenie priznáva poslancovi a poslancovi, ktorý po skončení volebného o
 
 > Poslancom, ktorí vykonávajú poslaneckú funkciu ku dňu účinnosti tohto zákona, patria nároky podľa tohto zákona od prvého dňa nasledujúceho mesiaca, v ktorom tento zákon nadobudol účinnosť.
 
-Ustanovenie je pôvodným prechodným ustanovením zákona. Poslancom, ktorí vykonávali poslaneckú funkciu ku dňu účinnosti zákona, patria nároky podľa tohto zákona od prvého dňa mesiaca nasledujúceho po mesiaci, v ktorom zákon nadobudol účinnosť (§ 31). Do tohto dňa sa ich nároky spravovali predchádzajúcou úpravou, zrušenou § 30. Ustanovenie má dnes len historický význam.
+Ustanovenie je pôvodným prechodným ustanovením zákona. Poslancom, ktorí vykonávali poslaneckú funkciu ku dňu účinnosti zákona, patria nároky podľa tohto zákona od prvého dňa mesiaca nasledujúceho po mesiaci, v ktorom zákon nadobudol účinnosť (§ 31). Do tohto dňa sa ich nároky spravovali predchádzajúcou úpravou, zrušenou § 30. Z ustanovenia vyplýva, že nároky poslancov vo funkcii nevznikali okamihom účinnosti zákona, ale až od začiatku nasledujúceho kalendárneho mesiaca; tým sa zabezpečilo, že sa plnenia za neúplný mesiac nemuseli pomerne deliť medzi starú a novú úpravu. Ustanovenie má dnes len historický význam, rovnakú techniku však zákon neskôr použil pri vedení kontrolného úradu (§ 29c).
 
 ### § 29a
 
