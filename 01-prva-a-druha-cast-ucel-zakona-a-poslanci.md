@@ -16,6 +16,13 @@ Druhá časť vety formuluje účel úpravy: odmeňovanie má zvýrazniť reáln
 
 Účelové ustanovenie slúži aj ako výkladové pravidlo: pri pochybnostiach treba uprednostniť taký výklad, ktorý zachováva vzájomnú previazanosť platov a nevytvára neodôvodnené rozdiely medzi zložkami moci.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [18SKomp/14/2025](https://www.nssud.sk/rozhodovacia-cinnost/) — 10. 11. 2025, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-18SKomp-14-2025.md)
+  > „Okrem toho z § 1 zákona č. 120/1993 Z. z. o platových pomeroch niektorých ústavných činiteľov možno vyvodiť, že zákonodarca považuje sudcu za ústavného činiteľa.“
+  >
+  > „Z citovaných ustanovení je zrejmé, že vzťah sudcu a štátu nie je pracovnoprávnym vzťahom zamestnanca a zamestnávateľa. Sudca je predstaviteľ súdnej (teda verejnej) moci, do svojej funkcie je ustanovený verejnoprávnym aktom (rozhodnutím prezidenta) a rovnako je z tejto funkcie odvolávaný.“
+
 #### DRUHÁ ČASŤ
 
 ### § 2 — Platové pomery poslancov Národnej rady Slovenskej republiky
