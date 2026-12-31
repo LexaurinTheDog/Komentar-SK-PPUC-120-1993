@@ -23,6 +23,8 @@ Druhá časť vety formuluje účel úpravy: odmeňovanie má zvýrazniť reáln
   >
   > „Z citovaných ustanovení je zrejmé, že vzťah sudcu a štátu nie je pracovnoprávnym vzťahom zamestnanca a zamestnávateľa. Sudca je predstaviteľ súdnej (teda verejnej) moci, do svojej funkcie je ustanovený verejnoprávnym aktom (rozhodnutím prezidenta) a rovnako je z tejto funkcie odvolávaný.“
 
+**Postavenie sudcu a právomoc súdu.** Citované pasáže pochádzajú z bodov 12 a 13 uznesenia 1KO/10/2021. Zaradenie sudcu medzi ústavných činiteľov podľa § 1 podporilo záver o osobitnom verejnoprávnom vzťahu sudcu k štátu. Jeho obsah určuje zákon a pri rozhodovaní sudcu štát nemôže vystupovať ako zamestnávateľ udeľujúci pokyny. Kompetenčný senát NS SR a NSS SR tento záver použil aj pri spore o vzdanie sa funkcie sudkyne. Z obsahu žaloby vyvodil, že sporný bol zánik funkcie, hoci žalobkyňa žiadala určiť neplatnosť svojho úkonu. Vyslovil právomoc správneho súdu a otázku platnosti vzdania sa funkcie nerozhodol (18SKomp/14/2025, body 9 až 14). (ECLI:SK:NSSSR:2025:9625200228.1)
+
 #### DRUHÁ ČASŤ
 
 ### § 2 — Platové pomery poslancov Národnej rady Slovenskej republiky
